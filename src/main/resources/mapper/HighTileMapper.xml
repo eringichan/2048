@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.example.demo.mapper.HighTileMapper">
+
+
+<insert id="insert" parameterType="int">
+INSERT INTO high_tile(tile) VALUES(#{tile})
+</insert>
+
+<select id="selectMaxTile" resultType="int">
+SELECT COALESCE(MAX(tile), 0) FROM high_tile
+</select>
+
+</mapper>
